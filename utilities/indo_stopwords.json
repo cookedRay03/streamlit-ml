@@ -1,0 +1,32 @@
+{
+    "stopwords_id": [
+        "di", "ke", "dari", "pada", "dalam", "untuk", "bagi", "demi", "tentang",
+        "mengenai", "terhadap", "oleh", "dengan", "tanpa", "antara", "sejak",
+        "hingga", "sampai", "selama", "sekitar", "menuju", "melalui", "lewat",
+
+        "dan", "atau", "serta", "tetapi", "tapi", "namun", "melainkan", "sedangkan",
+        "padahal", "karena", "sebab", "oleh", "sehingga", "maka", "akibatnya",
+        "jika", "kalau", "apabila", "bila", "asalkan", "meskipun", "walaupun",
+        "biarpun", "kendati", "supaya", "agar", "ketika", "saat", "sewaktu",
+        "tatkala", "sebelum", "sesudah", "setelah", "sambil", "seraya", "bahwa",
+        "yakni", "yaitu", "ialah", "adalah", "merupakan",
+
+        "saya", "aku", "kami", "kita", "kamu", "anda", "engkau", "kau", "kalian",
+        "dia", "ia", "beliau", "mereka", "ini", "itu", "tersebut", "begini",
+        "begitu", "sini", "situ", "sana", "nya", "ku", "mu",
+
+        "yang", "apa", "siapa", "kapan", "dimana", "mana", "mengapa", "kenapa",
+        "bagaimana", "berapa",
+
+        "sangat", "amat", "sekali", "terlalu", "lebih", "paling", "kurang", "cukup",
+        "agak", "hanya", "cuma", "saja", "juga", "pun", "pula", "lagi", "masih",
+        "sudah", "telah", "sedang", "akan", "hendak", "ingin", "mau", "harus",
+        "wajib", "perlu", "bisa", "dapat", "boleh", "mungkin", "pasti", "tentu",
+        "memang", "sebenarnya", "sesungguhnya", "semua", "seluruh", "segala",
+        "setiap", "tiap", "masing", "beberapa", "banyak", "sedikit", "para",
+        "suatu", "sebuah", "seorang", "seekor", "ada", "jadi", "menjadi",
+
+        "lah", "kah", "tah", "dong", "deh", "sih", "kok", "kan", "nih", "tuh",
+        "ya", "yah", "nah", "wah", "oh", "eh"
+    ]
+}
